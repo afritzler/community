@@ -40,6 +40,7 @@ export default withMermaid({
       { text: 'Home', link: 'https://ironcore.dev/', target: '_self' },
       { text: 'Blog', link: 'https://ironcore.dev/blog/', target: '_self' },
       { text: 'Overview', link: 'https://ironcore.dev/overview/', target: '_self' },
+      { text: 'Guides', link: 'https://ironcore.dev/guides/', target: '_self' },
       {
         text: 'Documentation',
         items: [
