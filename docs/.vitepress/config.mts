@@ -38,6 +38,7 @@ export default withMermaid({
     // https://vitepress.dev/reference/default-theme-config
     nav: [
       { text: 'Home', link: 'https://ironcore.dev/', target: '_self' },
+      { text: 'Blog', link: 'https://ironcore.dev/blog/', target: '_self' },
       { text: 'Overview', link: 'https://ironcore.dev/overview/', target: '_self' },
       {
         text: 'Documentation',
